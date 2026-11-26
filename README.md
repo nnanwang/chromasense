@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open the local address printed by Vite. Run `npm run build` for a production build.
+Open the local address printed by Vite. On macOS, you can also double-click `start-website.command` to install dependencies if needed and open the local preview. Run `npm run build` for a production build.
 
 ## Collection and artwork experience
 
