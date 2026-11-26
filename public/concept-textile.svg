@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-label="Illustrative geometric textile">
+  <defs>
+    <pattern id="weave" width="92" height="92" patternUnits="userSpaceOnUse">
+      <rect width="92" height="92" fill="#214b53"/>
+      <path d="M46 7 85 46 46 85 7 46Z" fill="#d3a579" stroke="#efe3c5" stroke-width="6"/>
+      <path d="M46 22 70 46 46 70 22 46Z" fill="#9e564d"/>
+      <path d="M46 34 58 46 46 58 34 46Z" fill="#e6d3a9"/>
+      <path d="M0 0 14 0 0 14M92 0 78 0 92 14M0 92 14 92 0 78M92 92 78 92 92 78" fill="none" stroke="#e4c89c" stroke-width="5"/>
+    </pattern>
+    <pattern id="threads" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0V5M0 0H5" stroke="#f1dfbb" stroke-width=".7" opacity=".32"/></pattern>
+  </defs>
+  <rect width="600" height="760" fill="#c09c79"/>
+  <path d="M64 0h472v760H64Z" fill="#e0c29b"/>
+  <path d="M86 0h428v760H86Z" fill="url(#weave)"/>
+  <path d="M86 0h428v760H86Z" fill="url(#threads)"/>
+  <path d="M86 117h428M86 623h428" stroke="#e5bd8e" stroke-width="13"/>
+  <path d="M86 129h428M86 610h428" stroke="#9e574e" stroke-width="5"/>
+  <rect x="151" y="184" width="298" height="392" fill="#214b53" opacity=".94" stroke="#edddbe" stroke-width="10"/>
+  <path d="M300 214 412 326 300 438 188 326Z" fill="#e7d4a8" stroke="#9f5f52" stroke-width="13"/>
+  <path d="M300 250 376 326 300 402 224 326Z" fill="#ae6257"/>
+  <path d="M300 280 346 326 300 372 254 326Z" fill="#245b5e" stroke="#e7d4a8" stroke-width="8"/>
+  <path d="M215 474h170M215 506h170M215 538h170" stroke="#e7d4a8" stroke-width="10" stroke-dasharray="22 15"/>
+  <path d="M68 0v760M532 0v760" stroke="#efe2c2" stroke-width="10" stroke-dasharray="14 9"/>
+</svg>

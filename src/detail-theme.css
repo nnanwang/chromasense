@@ -1,0 +1,157 @@
+.museum-detail { --ink:#181b1a; --muted:#515b55; --teal:#205c56; --violet:#985f55; --line:#cfc7ba; --paper:#fffdf8; background:#f7f3e9; color:#181b1a; }
+.museum-detail main { max-width:none; }
+.museum-detail .detail-header { background:#f7f3e9; }
+.museum-detail .detail-utility { max-width:1480px; min-height:51px; margin:auto; padding:0 56px; display:flex; align-items:center; justify-content:space-between; color:#39423b; font-size:10px; font-weight:800; letter-spacing:.13em; }
+.museum-detail .detail-brand-row { max-width:1480px; min-height:92px; margin:auto; padding:0 56px; display:flex; align-items:center; justify-content:center; position:relative; }
+.museum-detail .brand { font-size:33px; gap:12px; }
+.museum-detail .brand-mark { width:32px; height:32px; border-color:#087f79; }
+.museum-detail .brand-mark span { background:#087f79; }
+.museum-detail .brand > span:last-child > span { color:#087f79; }
+.museum-detail .header-actions { position:absolute; right:56px; top:50%; transform:translateY(-50%); gap:18px; }
+.museum-detail .prototype-pill { border-color:#c7d7cc; background:#eef3e9; color:#285b50; }
+.museum-detail .prototype-pill span { background:#238e77; }
+.museum-detail .text-button { color:#1c403b; }
+.museum-detail .detail-nav { display:flex; align-items:center; justify-content:center; gap:clamp(26px,5vw,75px); min-height:70px; border-top:1px solid #ddd9ce; border-bottom:1px solid #ddd9ce; }
+.museum-detail .detail-nav a, .museum-detail .detail-nav button { padding:10px 0; border:0; background:none; color:#181b1a; font-size:15px; font-weight:800; text-decoration:none; }
+.museum-detail .detail-nav a:hover, .museum-detail .detail-nav button:hover { color:#087f79; text-decoration:underline; text-underline-offset:8px; }
+.museum-detail .skip-link { background:#181b1a; border-radius:0; }
+.museum-detail button:focus-visible, .museum-detail a:focus-visible, .museum-detail input:focus-visible, .museum-detail summary:focus-visible { outline-color:#205c56; box-shadow:0 0 0 3px #fffdf8; }
+
+.museum-detail .intro { max-width:1580px; min-height:590px; margin:auto; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:0; align-items:stretch; }
+.museum-detail .intro-copy { max-width:none; padding:76px 68px 45px max(56px,calc((100vw - 1368px)/2)); background:#c69e90; display:flex; flex-direction:column; align-items:flex-start; }
+.museum-detail .eyebrow { color:#285951; }
+.museum-detail .eyebrow-line { background:#285951; }
+.museum-detail .intro h1 { max-width:650px; margin:27px 0 24px; color:#181b1a; font:800 clamp(43px,4.7vw,68px)/1.08 'Manrope',sans-serif; letter-spacing:-.075em; }
+.museum-detail .intro h1 em { display:block; margin-top:11px; color:#181b1a; font:normal clamp(38px,4.15vw,61px)/1.1 Georgia,serif; letter-spacing:-.05em; }
+.museum-detail .intro-description { max-width:560px; color:#272824; font-size:16px; line-height:1.65; }
+.museum-detail .intro-facts { width:100%; margin-top:auto; padding-top:38px; display:flex; gap:20px; }
+.museum-detail .intro-facts div { min-width:0; flex:1; padding-left:13px; border-color:#846c62; }
+.museum-detail .intro-facts strong { color:#205c56; font-size:24px; }
+.museum-detail .intro-facts span { color:#2e3731; white-space:normal; }
+.museum-detail .detail-hero-art { position:relative; min-height:590px; overflow:hidden; background:#312b27; }
+.museum-detail .detail-hero-art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 29%; filter:saturate(.72) contrast(1.04); }
+.museum-detail .detail-hero-art::after { content:''; position:absolute; inset:54% 0 0; background:linear-gradient(transparent,rgba(12,14,13,.72)); }
+.museum-detail .detail-hero-caption { position:absolute; left:35px; right:35px; bottom:28px; z-index:1; display:flex; flex-direction:column; gap:3px; color:#fff; }
+.museum-detail .detail-hero-caption span:first-child { margin-bottom:5px; font-size:9px; font-weight:800; letter-spacing:.17em; }
+.museum-detail .detail-hero-caption strong { font:700 29px Georgia,serif; }
+.museum-detail .detail-hero-caption span:last-child { font-size:11px; }
+
+.museum-detail .explorer { max-width:1480px; margin:auto; padding:88px 56px 0; }
+.museum-detail .section-kicker, .museum-detail .small-label, .museum-detail .panel-topline { color:#205c56; }
+.museum-detail .section-heading { margin-bottom:24px; }
+.museum-detail .section-heading h2, .museum-detail .context-heading h2 { font-size:clamp(32px,3.4vw,47px); letter-spacing:-.07em; }
+.museum-detail .simulation-badge { border-color:#8a9588; color:#354942; border-radius:0; background:#eae9dc; }
+.museum-detail .access-guide { margin-bottom:24px; padding:22px 26px; border:1px solid #cfc7ba; border-left:5px solid #205c56; border-radius:0; background:#ebe7da; }
+.museum-detail .access-guide h3 { font-size:20px; }
+.museum-detail .access-guide p:not(.small-label) { color:#404b43; font-size:13px; }
+.museum-detail .guide-audio-button { border-color:#205c56; border-radius:0; color:#205c56; background:#fffdf8; }
+.museum-detail .guide-audio-button:hover { background:#dce8dd; }
+.museum-detail .workspace { border:1px solid #cfc7ba; border-radius:0; background:#fffdf8; box-shadow:none; }
+.museum-detail .art-panel { background:#ece7da; }
+.museum-detail .control-panel { border-color:#d7d0c4; background:#fffdf8; }
+.museum-detail .art-panel-heading h3 { font-size:23px; }
+.museum-detail .state-chip { border-radius:0; background:#e3c9a4; color:#5b421e; white-space:nowrap; }
+.museum-detail .state-chip--after { background:#d4e5d8; color:#1c5c4d; }
+.museum-detail .artwork-caption, .museum-detail .art-help { color:#566158; }
+.museum-detail .artwork-caption a { color:#1a6056; }
+.museum-detail .artwork-hotspot { background:#205c56; }
+.museum-detail .artwork-hotspot:hover, .museum-detail .artwork-hotspot.is-selected { background:#9b6359; }
+.museum-detail .artwork-hotspot.is-selected { box-shadow:0 0 0 6px rgba(155,99,89,.4),0 3px 12px rgba(13,34,35,.32); }
+.museum-detail .panel-topline span:last-child { color:#6d786e; }
+.museum-detail .control-panel h3 { color:#181b1a; }
+.museum-detail .panel-intro, .museum-detail .audio-intro { color:#4e5b53; font-size:13px; }
+.museum-detail .region-button { border-color:#cbc8bd; border-radius:0; color:#273b33; background:#fffdf8; }
+.museum-detail .region-number { color:#205c56; }
+.museum-detail .region-button:hover { border-color:#205c56; }
+.museum-detail .region-button.is-active { border-color:#205c56; color:#fff; background:#205c56; box-shadow:none; }
+.museum-detail .region-button.is-active .region-number { color:#fff; }
+.museum-detail .control-divider { background:#dcd7ca; }
+.museum-detail .state-switch { border-color:#cdc9bc; border-radius:0; background:#eae8dd; }
+.museum-detail .state-switch button { border-radius:0; color:#3e5146; }
+.museum-detail .state-switch button.is-active { color:#fff; background:#205c56; box-shadow:none; }
+.museum-detail .description-card, .museum-detail .comparison-transcript { border-color:#d5cfc2; border-radius:0; background:#f2eee3; }
+.museum-detail .description-card p, .museum-detail .comparison-transcript p { color:#3c4940; }
+.museum-detail .description-card p { font-size:13px; }
+.museum-detail .description-dot { background:#a3695f; }
+.museum-detail .description-state, .museum-detail .comparison-transcript summary { color:#87554d; }
+.museum-detail .description-card .meaning { border-color:#d8d1c4; color:#4b6056; }
+.museum-detail .primary-button { border-color:#205c56; border-radius:0; background:#205c56; }
+.museum-detail .primary-button:hover { background:#154841; }
+.museum-detail .secondary-button { border-color:#aeb7a9; border-radius:0; color:#205c56; background:#fffdf8; }
+.museum-detail .secondary-button:hover { background:#e7eee4; }
+.museum-detail .music-study { border-color:#cbb8ad; border-radius:0; background:#efe3db; }
+.museum-detail .music-icon { border-radius:0; background:#9b6359; }
+.museum-detail .music-heading .small-label, .museum-detail .story-panel .small-label { color:#82534a; }
+.museum-detail .music-study > p, .museum-detail .story-panel p, .museum-detail .story-panel li { color:#453f39; font-size:12px; }
+.museum-detail .story-panel { border-color:#cbb8ad; border-radius:0; background:#fffaf2; }
+.museum-detail .story-button, .museum-detail .music-study .primary-button { border-color:#8d554b; border-radius:0; background:#8d554b; }
+.museum-detail .story-button:hover, .museum-detail .music-study .primary-button:hover { background:#744239; }
+.museum-detail .music-study .secondary-button { border-color:#ad8e83; color:#7b4a42; }
+.museum-detail .music-study .motif-explanation { border-color:#9b6359; border-radius:0; background:#fffaf2; }
+.museum-detail .music-volume { color:#5d493f; }
+.museum-detail .music-volume input { accent-color:#8d554b; }
+.museum-detail .music-study .music-note { border-color:#cbb8ad; }
+
+.museum-detail .context-section { max-width:1480px; margin:auto; padding:100px 56px 75px; }
+.museum-detail .context-heading p:last-child { color:#4e5b53; }
+.museum-detail .context-card { border-color:#d3ccbf; border-radius:0; background:#ebe6d9; }
+.museum-detail .context-card:nth-child(2) { background:#eadbd2; }
+.museum-detail .context-card:nth-child(3) { background:#e0e7dc; }
+.museum-detail .context-number, .museum-detail .context-card:nth-child(2) .context-number, .museum-detail .context-card:nth-child(3) .context-number { color:#205c56; }
+.museum-detail .context-card p { color:#414d43; font-size:13px; }
+.museum-detail .context-card .source-footnote { color:#3d584f; }
+.museum-detail .context-card a { color:#205c56; }
+.museum-detail .principle-strip { max-width:1368px; margin:0 auto 53px; border-radius:0; color:#254e43; background:#dfe4d8; }
+.museum-detail footer { max-width:1480px; color:#59675b; }
+
+.museum-detail.high-contrast { --ink:#111; --muted:#222; --teal:#004f45; --violet:#703b31; --paper:#fff; background:#fff; color:#111; }
+.museum-detail.high-contrast .detail-header, .museum-detail.high-contrast .intro-copy, .museum-detail.high-contrast .access-guide, .museum-detail.high-contrast .art-panel, .museum-detail.high-contrast .control-panel, .museum-detail.high-contrast .context-card, .museum-detail.high-contrast .music-study, .museum-detail.high-contrast .story-panel { background:#fff; }
+.museum-detail.high-contrast .intro h1, .museum-detail.high-contrast .intro h1 em, .museum-detail.high-contrast .intro-description, .museum-detail.high-contrast .intro-facts span { color:#111; }
+.museum-detail.high-contrast .workspace, .museum-detail.high-contrast .access-guide, .museum-detail.high-contrast .description-card, .museum-detail.high-contrast .music-study { border-color:#111; }
+.museum-detail.high-contrast .region-button.is-active, .museum-detail.high-contrast .state-switch button.is-active { background:#004f45; color:#fff; }
+.museum-detail.high-contrast button:focus-visible, .museum-detail.high-contrast a:focus-visible, .museum-detail.high-contrast input:focus-visible, .museum-detail.high-contrast summary:focus-visible { outline-color:#004f45; box-shadow:0 0 0 3px #fff; }
+
+@media (max-width:1050px) {
+  .museum-detail .detail-utility, .museum-detail .detail-brand-row { padding-left:30px; padding-right:30px; }
+  .museum-detail .header-actions { right:30px; }
+  .museum-detail .intro-copy { padding-left:40px; padding-right:40px; }
+  .museum-detail .explorer, .museum-detail .context-section { padding-left:30px; padding-right:30px; }
+  .museum-detail .principle-strip { margin-left:30px; margin-right:30px; }
+}
+@media (max-width:780px) {
+  .museum-detail .detail-utility { min-height:35px; font-size:8px; }
+  .museum-detail .detail-brand-row { min-height:67px; justify-content:flex-start; }
+  .museum-detail .brand { font-size:25px; }
+  .museum-detail .header-actions { right:30px; }
+  .museum-detail .detail-nav { min-height:55px; gap:25px; }
+  .museum-detail .detail-nav a, .museum-detail .detail-nav button { font-size:11px; }
+  .museum-detail .intro { grid-template-columns:1fr; }
+  .museum-detail .intro-copy { padding:50px 30px 30px; }
+  .museum-detail .intro h1 { font-size:clamp(41px,8vw,56px); }
+  .museum-detail .intro h1 em { font-size:clamp(37px,7.6vw,52px); }
+  .museum-detail .intro-facts { padding-top:30px; }
+  .museum-detail .detail-hero-art { min-height:430px; }
+  .museum-detail .explorer { padding-top:65px; }
+  .museum-detail .control-panel { border-left:0; border-top:1px solid #d7d0c4; }
+}
+@media (max-width:520px) {
+  .museum-detail .detail-utility, .museum-detail .detail-brand-row { padding-left:18px; padding-right:18px; }
+  .museum-detail .detail-utility span:last-child { display:none; }
+  .museum-detail .brand { font-size:21px; }
+  .museum-detail .brand-mark { width:27px; height:27px; }
+  .museum-detail .header-actions { right:18px; }
+  .museum-detail .prototype-pill { display:none; }
+  .museum-detail .detail-nav { gap:15px; }
+  .museum-detail .detail-nav a, .museum-detail .detail-nav button { font-size:10px; }
+  .museum-detail .intro-copy { padding:43px 19px 28px; }
+  .museum-detail .intro h1 { font-size:40px; }
+  .museum-detail .intro h1 em { font-size:37px; }
+  .museum-detail .intro-description { font-size:15px; }
+  .museum-detail .intro-facts { gap:5px; }
+  .museum-detail .intro-facts div { padding-left:8px; }
+  .museum-detail .intro-facts strong { font-size:20px; }
+  .museum-detail .intro-facts span { font-size:9px; }
+  .museum-detail .detail-hero-art { min-height:355px; }
+  .museum-detail .explorer, .museum-detail .context-section { padding-left:18px; padding-right:18px; }
+  .museum-detail .principle-strip { margin-left:18px; margin-right:18px; }
+}

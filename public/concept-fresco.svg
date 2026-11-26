@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-label="Illustrative worn wall painting">
+  <defs>
+    <linearGradient id="plaster" x2="1" y2="1"><stop stop-color="#c5846f"/><stop offset=".52" stop-color="#d9a989"/><stop offset="1" stop-color="#a76659"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer></filter>
+    <pattern id="border" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M36 4 67 36 36 67 5 36Z" fill="none" stroke="#8a4b4f" stroke-width="6"/><circle cx="36" cy="36" r="8" fill="#ede0bf"/></pattern>
+  </defs>
+  <rect width="600" height="760" fill="#b57d6b"/>
+  <rect x="29" y="28" width="542" height="704" fill="url(#plaster)" stroke="#874e4c" stroke-width="12"/>
+  <rect x="46" y="44" width="508" height="93" fill="url(#border)"/>
+  <rect x="46" y="622" width="508" height="93" fill="url(#border)"/>
+  <path d="M67 274c84-93 182-93 280-26 65 44 136 51 202 0v258c-137 85-318 61-482-12Z" fill="#d6ae84" opacity=".52"/>
+  <circle cx="308" cy="389" r="168" fill="#dfa688" stroke="#9e6261" stroke-width="10"/>
+  <circle cx="308" cy="389" r="140" fill="none" stroke="#f0d4a5" stroke-width="5" stroke-dasharray="12 13"/>
+  <path d="M157 398c68-13 107-67 151-87 49-21 98 9 135 51-41-16-73-13-96 8 11 67-28 131-96 151-54-10-76-52-94-123Z" fill="#396f72"/>
+  <path d="M174 395c46 36 85 38 124 10 30-23 48-26 69-22-45 49-82 89-117 92-44-4-65-32-76-80Z" fill="#d4c8a6"/>
+  <path d="M323 329c-6-49 9-93 36-124 4 45 1 84-13 114Z" fill="#376b68"/>
+  <path d="M391 385c60-50 102-63 133-60-22 43-56 70-114 77Z" fill="#376b68"/>
+  <path d="M146 527c34-47 64-47 92-4M336 526c29-39 61-39 95-5" fill="none" stroke="#875951" stroke-width="13" stroke-linecap="round"/>
+  <path d="M55 195c58 11 77 47 75 106l-37 38-37-14ZM454 154l96 20-4 119-34-27-51 9Z" fill="#ead9b8" opacity=".71"/>
+  <path d="M120 550 93 578l35 33-29 44M485 451l-35 27 28 40-18 55" fill="none" stroke="#804e4e" stroke-width="5" opacity=".55"/>
+  <rect width="600" height="760" filter="url(#grain)" opacity=".67"/>
+</svg>

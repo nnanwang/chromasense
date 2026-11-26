@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-label="Illustrative manuscript fragment">
+  <defs><linearGradient id="page" x2="1" y2="1"><stop stop-color="#e8d7ad"/><stop offset=".6" stop-color="#f4e7c8"/><stop offset="1" stop-color="#cfb98c"/></linearGradient><filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="10"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".11"/></feComponentTransfer></filter></defs>
+  <rect width="600" height="760" fill="#4a665f"/>
+  <path d="M78 29 522 44l17 666-468 14Z" fill="#b69670"/>
+  <path d="M89 40 510 54l16 641-442 18Z" fill="url(#page)" stroke="#856c4f" stroke-width="4"/>
+  <path d="M124 83h351v584H124Z" fill="none" stroke="#a46659" stroke-width="8"/>
+  <path d="M135 95h329v560H135Z" fill="none" stroke="#496b67" stroke-width="3"/>
+  <path d="M152 134h110v133H152Z" fill="#b86457" stroke="#d4ad70" stroke-width="9"/>
+  <path d="M190 238V156h36m-37 39h29m-28 43h35" fill="none" stroke="#eed6a0" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280 156h158M280 183h143M280 210h153M280 237h136" stroke="#675749" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+  <path d="M154 302h289M154 333h277M154 364h292M154 395h258M154 426h284M154 457h271M154 488h293M154 519h251M154 550h275M154 581h231" stroke="#635747" stroke-width="8" stroke-linecap="round" opacity=".62"/>
+  <circle cx="423" cy="605" r="26" fill="none" stroke="#b76554" stroke-width="8"/><path d="M401 607c22-31 41-24 45 3" fill="none" stroke="#b76554" stroke-width="6"/>
+  <path d="M84 598c18-24 31-30 48-20l30 77-64 40-16-18ZM434 41l70 13 9 94-42-23-39-30Z" fill="#ceb389" opacity=".8"/>
+  <path d="M95 43 508 54l16 641-442 18Z" filter="url(#paper)"/>
+</svg>
