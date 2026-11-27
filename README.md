@@ -37,7 +37,7 @@ The optional soundscape has three phases: a quiet opening for observation, soft 
 
 ## Workshop materials
 
-The `materials/` folder contains editable PowerPoint slides for both 90-minute sessions and the Session 1 Figma workboard source. Use `ChromaSense_Class2_Focused_Submission_Workshop_Editable.pptx` for the revised second class; it removes repeated Session 1 teaching content and focuses on the four screens, submission outline, and one-minute introduction. Session 2 is a submission workshop: students move from a concept to an English 3–5 page narrative and a 60-second introduction video, then rehearse a short pitch. Confirm the current Diamond Challenge rules at [diamondchallenge.org](https://diamondchallenge.org/competition/) before submission.
+The `materials/` folder contains the Session 1 Figma workboard and four concept screens for Figma import. Session 2 uses these screens to develop an English project narrative and a 60-second introduction. Confirm the current Diamond Challenge rules at [diamondchallenge.org](https://diamondchallenge.org/competition/) before submission.
 
 ## Sharing
 
